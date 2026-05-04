@@ -1,0 +1,9 @@
+﻿<Application x:Class="Lab_rab2_RakhmatullinR.I.___23_01.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:Lab_rab2_RakhmatullinR.I.___23_01"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+         
+    </Application.Resources>
+</Application>
